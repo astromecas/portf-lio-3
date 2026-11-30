@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio Astromecas</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css?v=2">
-  <link rel="stylesheet" href="css/hero.css?v=2">
-  <link rel="stylesheet" href="css/biblioteca.css?v=2">
-  <link rel="stylesheet" href="css/modal.css?v=2">
-  <link rel="stylesheet" href="css/curriculo.css?v=2">
-  <link rel="stylesheet" href="css/sobre.css?v=2">
-  <link rel="stylesheet" href="css/galeria.css?v=2">
+  <link rel="stylesheet" href="css/global.css?v=17">
+  <link rel="stylesheet" href="css/hero.css?v=17">
+  <link rel="stylesheet" href="css/biblioteca.css?v=14">
+  <link rel="stylesheet" href="css/modal.css?v=7">
+  <link rel="stylesheet" href="css/curriculo.css?v=7">
+  <link rel="stylesheet" href="css/sobre.css?v=7">
+  <link rel="stylesheet" href="css/galeria.css?v=9">
 </head>
 <body>
 
@@ -31,8 +31,14 @@
   <!-- hero -->
   <section id="topo" class="hero">
 
+    <!-- Fundo Animado do Hero -->
+    <div class="hero-bg-wrap" id="heroBgWrap" aria-hidden="true">
+      <div class="hero-bg-img"></div>
+    </div>
+
     <!-- Card Fixo Direto da Playlist Spotify no Canto Superior Direito -->
     <div class="hero-spotify-card">
+
       <div class="spotify-card-body">
         <iframe style="border:0; outline:none; border-radius:12px;" src="https://open.spotify.com/embed/playlist/6eLptyfogzBjzWLOn7gbEO?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
       </div>
@@ -51,10 +57,8 @@
     </div>
 
     <div class="hero-meio">
-      <div class="hero-perfil">
-        <div class="hero-perfil-moldura">
-          <img src="img/foto_moana.jpg" alt="Moana Astromecas" class="hero-perfil-foto">
-        </div>
+      <div class="hero-perfil hero-perfil-atlas">
+        <img src="img/mito_atlas.png?v=2" alt="Moana Astromecas" class="hero-atlas-foto">
       </div>
 
       <div class="hero-texto">
@@ -78,14 +82,25 @@
   <!-- matérias -->
   <section id="materias" class="sec-bib">
     <div class="wrap">
-      <div class="sec-cab reveal">
-        <span class="sec-label">Acervo Acadêmico</span>
-        <h2 class="sec-titulo">A Biblioteca</h2>
-        <p class="sec-sub">Cada matéria virou um volume. Clique nos livros para abrir.</p>
+      <div class="sec-cab reveal sec-cab-artemis">
+        <div class="artemis-fresco" aria-hidden="true">
+          <img src="img/artemis.jpg" alt="" class="artemis-fresco-img">
+        </div>
+        <div class="artemis-content">
+          <span class="sec-label artemis-label">Acervo Acadêmico</span>
+          <h2 class="sec-titulo artemis-title">Biblioteca de Matérias</h2>
+          <div class="artemis-divider">
+            <span class="artemis-line"></span>
+            <span class="artemis-gem">🏹</span>
+            <span class="artemis-line"></span>
+          </div>
+          <p class="sec-sub artemis-sub">Cada matéria virou um volume. Clique nos livros para abrir.</p>
+        </div>
       </div>
     </div>
 
     <div class="bib reveal">
+      <img src="img/mito_eros_psique.png?v=2" alt="" class="mito-layout-fig mito-eros" aria-hidden="true">
       <div class="bib-luz"></div>
 
       <div class="bib-parede">
@@ -193,9 +208,14 @@
   <!-- galeria / mural -->
   <section id="galeria" class="sec-galeria">
     <div class="wrap">
-      <div class="sec-cab reveal">
+      <div class="sec-cab reveal sec-cab-icaro">
         <span class="sec-label">Da Minha Galeria</span>
         <h2 class="sec-titulo">Um Pouco da Minha Vida</h2>
+        <div class="artemis-divider">
+          <span class="artemis-line"></span>
+          <span class="artemis-gem">🪶</span>
+          <span class="artemis-line"></span>
+        </div>
       </div>
     </div>
 
@@ -212,26 +232,40 @@
           class="mural-img"
         >
       </div>
-      <p class="mural-legenda">Memórias, sonhos & fragmentos de vida</p>
+      <p class="mural-legenda">Memórias, sonhos & fragmentos de vida · <em>"Quem ousa voar, toca as estrelas"</em></p>
     </div>
 
-    <div class="cortina esq" aria-hidden="true">
-      <div class="cortina-tecido"></div>
+    <!-- Gravura decorativa de Ícaro no layout -->
+    <img src="img/mito_icaro.png?v=2" alt="" class="mito-layout-fig mito-icaro" aria-hidden="true">
+
+    <!-- Colunas Gregas Clássicas em Mármore Escuro e Ouro -->
+    <div class="coluna-grega esq" aria-hidden="true">
+      <div class="coluna-capitel"></div>
+      <div class="coluna-fuste"></div>
+      <div class="coluna-base"></div>
     </div>
-    <div class="cortina dir" aria-hidden="true">
-      <div class="cortina-tecido"></div>
+    <div class="coluna-grega dir" aria-hidden="true">
+      <div class="coluna-capitel"></div>
+      <div class="coluna-fuste"></div>
+      <div class="coluna-base"></div>
     </div>
   </section>
 
 
   <!-- minha estante de livros favoritos -->
   <section id="sobre" class="sec-sobre">
+    <!-- Gravura decorativa de As Três Graças no layout -->
+    <img src="img/mito_gracas.png" alt="" class="mito-layout-fig mito-gracas" aria-hidden="true">
     <div class="wrap" style="max-width:1100px">
 
-      <div class="sec-cab reveal">
+      <div class="sec-cab reveal sec-cab-mnemosine">
         <h2 class="sec-titulo">Minha Estante</h2>
         <span class="sec-label" style="display:block; margin-top: 0.5rem;">Leituras Favoritas</span>
-        <div class="sec-linha"></div>
+        <div class="artemis-divider">
+          <span class="artemis-line"></span>
+          <span class="artemis-gem">📜</span>
+          <span class="artemis-line"></span>
+        </div>
       </div>
 
       <div class="estante reveal">
@@ -312,7 +346,7 @@
 
   <button id="voltarTopo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
-  <script src="js/materias.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/materias.js?v=3"></script>
+  <script src="js/main.js?v=15"></script>
 </body>
 </html>
